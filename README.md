@@ -35,3 +35,12 @@ W trakcie wyboru. Do ustalenia:
 - model językowy do streszczania i generowania raportu,
 - backend,
 - frontend.
+
+## Zespół
+
+| Imię i nazwisko | Rola |
+| --- | --- |
+| _do uzupełnienia_ | _do uzupełnienia_ |
+| _do uzupełnienia_ | _do uzupełnienia_ |
+| _do uzupełnienia_ | _do uzupełnienia_ |
+| _do uzupełnienia_ | _do uzupełnienia_ |
